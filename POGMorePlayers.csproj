@@ -100,7 +100,7 @@
       <_ManifestLine Include="  &quot;name&quot;: &quot;$(AssemblyName)&quot;," />
       <_ManifestLine Include="  &quot;author&quot;: &quot;GlitchApotamus&quot;," />
       <_ManifestLine Include="  &quot;version_number&quot;: &quot;$(Version)&quot;," />
-      <_ManifestLine Include="  &quot;website_url&quot;: &quot;https://cc-haven.net&quot;," />
+      <_ManifestLine Include="  &quot;website_url&quot;: &quot;https://github.com/GlitchApotamus/POGMorePlayers&quot;," />
       <_ManifestLine Include="  &quot;description&quot;: &quot;Add more players to pit of goblin servers&quot;," />
       <_ManifestLine Include="  &quot;dependencies&quot;: [&quot;Largo-POG_Config-1.1.1&quot;, &quot;LavaGang-MelonLoader-0.7.3&quot;]" />
       <_ManifestLine Include="}" />
