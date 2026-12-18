@@ -24,7 +24,7 @@ jobs:
           tag="${GITHUB_REF_NAME:-${{ github.event.release.tag_name }}}"
           gh release download "$tag" \
             --repo "${{ github.repository }}" \
-            --pattern "POGPOVChanger-*.zip" \
+            --pattern "POGMorePlayers-*.zip" \
             --dir release-assets
 
       - name: Install Thunderstore CLI
@@ -38,7 +38,7 @@ jobs:
           TCLI_AUTH_TOKEN: ${{ secrets.TCLI_AUTH_TOKEN }}
         shell: bash
         run: |
-          zip_file=$(find release-assets -name "POGPOVChanger-*.zip" | head -n 1)
+          zip_file=$(find release-assets -name "POGMorePlayers-*.zip" | head -n 1)
           tcli publish --config-path ./thunderstore.toml --token "$TCLI_AUTH_TOKEN" --file "$zip_file"
           if [ $? -ne 0 ]; then
             echo "Failed to publish to Thunderstore"
