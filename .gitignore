@@ -4,3 +4,8 @@ obj/
 *.user
 *.suo
 .idea/
+patched-code/
+ml-api/
+il2cpp-decompiled/
+decompiled/
+decompiled-netcode/
