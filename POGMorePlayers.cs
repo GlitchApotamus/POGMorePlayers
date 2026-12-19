@@ -106,7 +106,7 @@ public sealed class POGMorePlayers : MelonMod
                         0f,
                         true,
                         true)
-                        .Info("Sets the host connection cap and the maximum members advertised by new EOS lobbies. Recreate an existing lobby after changing this value.")
+                        // .Info("Sets the host connection cap and the maximum members advertised by new EOS lobbies. Recreate an existing lobby after changing this value.")
                 },
                 new ModInfo("1.0.0", "Max server player count control", "GlitchApotamus"));
 
